@@ -1,0 +1,24 @@
+.build/
+build/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.log
+.env
+
+.ruff_cache/
+# Never package a machine list, watch journal, captured sessions or local diagnostics.
+machines.json
+config.json
+.env.*
+*.sqlite3-*
+*.db
+*.jsonl
+*.pem
+*.key
+*.sock
+*.app/
+*.xcuserstate
+xcuserdata/
+.venv/

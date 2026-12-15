@@ -1,0 +1,18 @@
+{
+  "local": { "name": "This Mac" },
+  "remotes": [
+    {
+      "id": "studio",
+      "name": "Studio",
+      "ssh": ["studio"]
+    },
+    {
+      "id": "render",
+      "name": "Render box",
+      "ssh": ["gateway", "renderer"],
+      "sensors": {
+        "locks": ["/var/lock/render/gpu-{index}.lock"]
+      }
+    }
+  ]
+}
